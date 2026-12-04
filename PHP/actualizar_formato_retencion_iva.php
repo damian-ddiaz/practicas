@@ -3,17 +3,17 @@
 
 // DEVELOPER
 
-$host = '172.16.7.50';
-$db = 'webservices';
-$user = 'scryptcase';
-$pass = 'Mt*1329*--1';
+$host = '0.0.0.0';
+$db = 'database';
+$user = 'usuario';
+$pass = 'password';
 
 // PRODUCCION
 /*
-$host = '45.179.164.7';
-$db = 'webservices';
-$user = 'scryptcase';
-$pass = 'Mt*1329*--1';
+$host = '0.0.0.0';
+$db = 'database';
+$user = 'usuario';
+$pass = 'password';
 */
 
 $conn = new mysqli($host, $user, $pass, $db);
